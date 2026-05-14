@@ -27,7 +27,7 @@ function rinkliavosSuma(
     (
       (tarifas.formule === "plotas"
         ? Number((plotas * Number(tarifas.pastoviosios_tarifas)).toFixed(2))
-        : Number(tarifas.pastoviosios_tarifas)) * 12
+        : Number(tarifas.pastoviosios_tarifas).toFixed(2)) * 12
     ).toFixed(2),
   );
 
@@ -45,7 +45,7 @@ function rinkliavosSuma(
     kintamojiDalis = Number(
       (tarifas.formule === "plotas"
         ? Number((plotas * Number(tarifas.kintamosios_tarifas)).toFixed(2))
-        : Number(tarifas.kintamosios_tarifas)) * 12,
+        : Number(tarifas.kintamosios_tarifas.toFixed(2))) * 12,
     ).toFixed(2);
     kintamojiDalis = Number(kintamojiDalis);
   }
