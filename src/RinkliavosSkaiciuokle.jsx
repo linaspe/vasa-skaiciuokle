@@ -1,4 +1,4 @@
-import  { useState } from "react";
+import { useState } from "react";
 import { Alert, Card, Col, Row, Stack, Table } from "react-bootstrap";
 
 import rinkliavosSuma from "../shared/skaiciuokle/rinkliavosSuma.js";
@@ -78,6 +78,10 @@ const PritaikytasTarifas = ({ tarifas, konteinerioTipas }) => {
           <br />
 
           <small>Formulė: {tarifas.formule}</small>
+          <br />
+          {konteinerioTipas === "Individualus" && (
+            <small>Individualaus konteienrio pastaba</small>
+          )}
         </Card.Text>
       </Card.Body>
     </Card>
