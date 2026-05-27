@@ -122,7 +122,7 @@
     "kintamosios_tarifas": 0.6254,
     "formule": "kiekis",
     "plotas_nuo": 0,
-    "plotas_iki": 200,
+    "plotas_iki": 100,
     "default_nto": "FALSE"
   },
   {
@@ -130,8 +130,8 @@
     "pastoviosios_tarifas": 3.0695,
     "kintamosios_tarifas": 3.7221,
     "formule": "kiekis",
-    "plotas_nuo": 201,
-    "plotas_iki": 300,
+    "plotas_nuo": 101,
+    "plotas_iki": 400,
     "default_nto": "FALSE"
   },
   {
@@ -139,8 +139,8 @@
     "pastoviosios_tarifas": 10.1805,
     "kintamosios_tarifas": 12.3432,
     "formule": "kiekis",
-    "plotas_nuo": 301,
-    "plotas_iki": 400,
+    "plotas_nuo": 401,
+    "plotas_iki": 1000,
     "default_nto": "FALSE"
   },
   {
@@ -148,8 +148,8 @@
     "pastoviosios_tarifas": 27.0137,
     "kintamosios_tarifas": 32.7508,
     "formule": "kiekis",
-    "plotas_nuo": 401,
-    "plotas_iki": 500,
+    "plotas_nuo": 1001,
+    "plotas_iki": 3000,
     "default_nto": "FALSE"
   },
   {
@@ -157,8 +157,8 @@
     "pastoviosios_tarifas": 89.4422,
     "kintamosios_tarifas": 108.4385,
     "formule": "kiekis",
-    "plotas_nuo": 501,
-    "plotas_iki": 600,
+    "plotas_nuo": 3001,
+    "plotas_iki": 7000,
     "default_nto": "FALSE"
   },
   {
@@ -166,8 +166,8 @@
     "pastoviosios_tarifas": 139.9743,
     "kintamosios_tarifas": 169.7039,
     "formule": "kiekis",
-    "plotas_nuo": 601,
-    "plotas_iki": 700,
+    "plotas_nuo": 7001,
+    "plotas_iki": 20000,
     "default_nto": "FALSE"
   },
   {
@@ -175,7 +175,7 @@
     "pastoviosios_tarifas": 450.3139,
     "kintamosios_tarifas": 545.9552,
     "formule": "kiekis",
-    "plotas_nuo": 701,
+    "plotas_nuo": 20001,
     "plotas_iki": 999999,
     "default_nto": "FALSE"
   },
