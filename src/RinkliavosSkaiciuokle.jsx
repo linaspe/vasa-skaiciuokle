@@ -177,7 +177,7 @@ const RinkliavosSkaiciuokle = () => {
 
       {result && !result.error && (
         <Row>
-          <Col md={6}>
+          <Col md={12}>
             <RinkliavosRezultatai
               pastoviojiDalis={result.PastoviojiDalis}
               kintamojiDalis={result.KintamojiDalis}
