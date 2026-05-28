@@ -75,12 +75,17 @@ const PritaikytasTarifas = ({ tarifas, konteinerioTipas }) => {
               ? `${tarifas.kintamosios_tarifas} €.`
               : "11.11  € už kub.m."}
           </small>
-          <br />
+          {/*<br />*/}
 
-          <small>Formulė: {tarifas.formule}</small>
+          {/*<small>Formulė: {tarifas.formule}</small>*/}
           <br />
           {konteinerioTipas === "Individualus" && (
             <small>Individualaus konteienrio pastaba</small>
+          )}
+
+          <br />
+          {tarifas.formule === "kiekis" && (
+            <small>Sandelio pastaba</small>
           )}
         </Card.Text>
       </Card.Body>
