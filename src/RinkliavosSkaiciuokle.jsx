@@ -65,9 +65,11 @@ const PritaikytasTarifas = ({ tarifas, konteinerioTipas }) => {
       <Card.Body>
         <Card.Title as="h6">Pritaikytas tarifas:</Card.Title>
         <Card.Text as="div">
-          <small>
-            Pastoviosios dalies tarifas: {tarifas.pastoviosios_tarifas} €.
-          </small>
+
+            <small>
+              Pastoviosios dalies tarifas: {tarifas.pastoviosios_tarifas} €.
+            </small>
+
           <br />
           <small>
             Kintamosios dalies tarifas:{" "}
@@ -80,12 +82,28 @@ const PritaikytasTarifas = ({ tarifas, konteinerioTipas }) => {
           {/*<small>Formulė: {tarifas.formule}</small>*/}
           <br />
           {konteinerioTipas === "Individualus" && (
-            <small>Individualaus konteienrio pastaba</small>
+            <small>
+              Rinkliavos kintamoji dalis, kai prie nekilnojamojo turto objekto
+              priskirtas individualaus naudojimo mišrių komunalinių atliekų
+              konteineris, skaičiuojama Rinkliavos kintamosios dedamąją
+              dauginant iš mišrių komunalinių atliekų konteinerio tūrio
+              (dydžio), ištuštinimų kiekio per metus ir konteinerių
+              skaičiaus.{" "}
+            </small>
           )}
 
           <br />
           {tarifas.formule === "kiekis" && (
-            <small>Sandelio pastaba</small>
+            <small>
+              Sandėliavimo paskirties pastatų kategorijos išdėstytos Vilniaus
+              miesto savivaldybės tarybos 2017 m. vasario 1 d. sprendimu Nr.
+              1-818 „Dėl Vilniaus miesto savivaldybės vietinės rinkliavos už
+              komunalinių atliekų surinkimą iš atliekų turėtojų ir atliekų
+              tvarkymą nuostatų patvirtinimo“ patvirtintų Vilniaus miesto
+              savivaldybės vietinės rinkliavos už komunalinių atliekų ir
+              komunalinėms atliekoms nepriskiriamų buityje susidarančių atliekų
+              tvarkymą nuostatų  2 priedo 2 lentelėje.{" "}
+            </small>
           )}
         </Card.Text>
       </Card.Body>
