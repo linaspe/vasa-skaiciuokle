@@ -148,14 +148,14 @@ const RinkliavosSkaiciuokle = () => {
 
   return (
     <Stack gap={3}>
-      <h3 style={{ display: "flex", alignItems: "center" }}>
-        <img
-          src={vasaLogo}
-          alt="VASA Logo"
-          style={{ height: "1.5em", marginRight: "0.5em" }}
-        />
-        Vilniaus miesto atliekų surinkimo rinkliavos skaičiuoklė už 2026 m.
-      </h3>
+      {/*<h3 style={{ display: "flex", alignItems: "center" }}>*/}
+      {/*  <img*/}
+      {/*    src={vasaLogo}*/}
+      {/*    alt="VASA Logo"*/}
+      {/*    style={{ height: "1.5em", marginRight: "0.5em" }}*/}
+      {/*  />*/}
+      {/*  Vilniaus miesto atliekų surinkimo rinkliavos skaičiuoklė už 2026 m.*/}
+      {/*</h3>*/}
       {/*<h4 className="text-danger">Projektas</h4>*/}
       <SkaiciuoklesParmetrai
         formValues={formValues}
