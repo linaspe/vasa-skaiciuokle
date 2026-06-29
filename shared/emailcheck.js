@@ -147,4 +147,4 @@ async function validateEmails(input, options = {}) {
   };
 }
 
-validateEmails("linas@godddggle.lt").then(result => console.log(result));
+validateEmails("linas@lekiammmm.lt; leonidas@gmail.com").then(result => console.log(result));

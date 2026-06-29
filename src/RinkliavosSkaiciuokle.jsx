@@ -65,11 +65,9 @@ const PritaikytasTarifas = ({ tarifas, konteinerioTipas }) => {
       <Card.Body>
         <Card.Title as="h6">Pritaikytas tarifas:</Card.Title>
         <Card.Text as="div">
-
-            <small>
-              Pastoviosios dalies tarifas: {tarifas.pastoviosios_tarifas} €.
-            </small>
-
+          <small>
+            Pastoviosios dalies tarifas: {tarifas.pastoviosios_tarifas} €.
+          </small>
           <br />
           <small>
             Kintamosios dalies tarifas:{" "}
@@ -78,7 +76,6 @@ const PritaikytasTarifas = ({ tarifas, konteinerioTipas }) => {
               : "11.11  € už kub.m."}
           </small>
           {/*<br />*/}
-
           {/*<small>Formulė: {tarifas.formule}</small>*/}
           <br />
           {konteinerioTipas === "Individualus" && (
@@ -90,8 +87,14 @@ const PritaikytasTarifas = ({ tarifas, konteinerioTipas }) => {
               (dydžio), ištuštinimų kiekio per metus ir konteinerių
               skaičiaus.{" "}
             </small>
+          )}{" "}
+          {konteinerioTipas === "Kolektyvinis" && (
+            <small>
+              Pastovioji ir kintamoji dalys apskaičiuojamos objekto bendrą plotą
+              (kv. m) padauginus iš Nuostatuose numatytų tarifų ir mokestinio
+              laikotarpio mėnesių skaičiaus.{" "}
+            </small>
           )}
-
           <br />
           {tarifas.formule === "kiekis" && (
             <small>
@@ -105,6 +108,12 @@ const PritaikytasTarifas = ({ tarifas, konteinerioTipas }) => {
               tvarkymą nuostatų  2 priedo 2 lentelėje.{" "}
             </small>
           )}
+          <small>
+            Daugiau apie rinkliavos skaičiavimą -{" "}
+            <a href="https://vasa.lt/apie-rinkliava" target="_blank" rel="noopener noreferrer">
+              vasa.lt
+            </a>{" "}
+          </small>
         </Card.Text>
       </Card.Body>
     </Card>
