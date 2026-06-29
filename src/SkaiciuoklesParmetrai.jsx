@@ -58,7 +58,7 @@ const SkaiciuoklesParmetrai = ({
           </Col>
           <Col md>
             <Form.Group controlId="plotas">
-              <Form.Label>Plotas</Form.Label>
+              <Form.Label>Plotas kv.m.</Form.Label>
               <Form.Control
                 required
                 name="plotas"

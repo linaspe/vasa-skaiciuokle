@@ -29,7 +29,7 @@ const RinkliavosRezultatai = ({ pastoviojiDalis, kintamojiDalis }) => {
       <Table striped bordered hover size="sm">
         <thead>
           <tr>
-            <th className="fw-bold">Apskaičiuota rinkliava</th>
+            <th className="fw-bold">Apskaičiuota  rinkliava už 2026 metus</th>
             <th className="text-end fw-bold">Suma</th>
           </tr>
         </thead>
@@ -154,7 +154,7 @@ const RinkliavosSkaiciuokle = () => {
           alt="VASA Logo"
           style={{ height: "1.5em", marginRight: "0.5em" }}
         />
-        Vilniaus miesto atliekų surinkimo rinkliavos skaičiuoklė
+        Vilniaus miesto atliekų surinkimo rinkliavos skaičiuoklė už 2026 m.
       </h3>
       {/*<h4 className="text-danger">Projektas</h4>*/}
       <SkaiciuoklesParmetrai
