@@ -112,11 +112,11 @@ const PritaikytasTarifas = ({ tarifas, konteinerioTipas }) => {
               tvarkymą nuostatų patvirtinimo“ patvirtintų Vilniaus miesto
               savivaldybės vietinės rinkliavos už komunalinių atliekų ir
               komunalinėms atliekoms nepriskiriamų buityje susidarančių atliekų
-              tvarkymą nuostatų  2 priedo 2 lentelėje.{" "}
+              tvarkymą nuostatų 2 priedo 2 lentelėje.{" "}
             </small>
           )}
           <small>
-            Daugiau apie rinkliavos skaičiavimą —{" "}
+            Daugiau apie rinkliavos skaičiavimą –{" "}
             <a
               href="https://vasa.lt/apie-rinkliava"
               target="_blank"
