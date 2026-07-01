@@ -91,8 +91,15 @@ const PritaikytasTarifas = ({ tarifas, konteinerioTipas }) => {
           {konteinerioTipas === "Kolektyvinis" && (
             <small>
               Pastovioji ir kintamoji dalys apskaičiuojamos objekto bendrą plotą
-              (kv. m) padauginus iš Nuostatuose numatytų tarifų ir mokestinio
-              laikotarpio mėnesių skaičiaus.{" "}
+              (kv. m) padauginus iš{" "}
+              <a
+                href="https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/9d2846c2ef0b11e6be918a531b2126ab/asr"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Nuostatuose
+              </a>{" "}
+              numatytų tarifų ir mokestinio laikotarpio mėnesių skaičiaus.{" "}
             </small>
           )}
           <br />
@@ -109,8 +116,12 @@ const PritaikytasTarifas = ({ tarifas, konteinerioTipas }) => {
             </small>
           )}
           <small>
-            Daugiau apie rinkliavos skaičiavimą -{" "}
-            <a href="https://vasa.lt/apie-rinkliava" target="_blank" rel="noopener noreferrer">
+            Daugiau apie rinkliavos skaičiavimą —{" "}
+            <a
+              href="https://vasa.lt/apie-rinkliava"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               vasa.lt
             </a>{" "}
           </small>
@@ -123,7 +134,7 @@ const PritaikytasTarifas = ({ tarifas, konteinerioTipas }) => {
 const RinkliavosSkaiciuokle = () => {
   const [formValues, setFormValues] = useState({
     paskirtis: defaultKategorija,
-    plotas: "100",
+    // plotas: "100",
     pakelimai: "26",
   });
 

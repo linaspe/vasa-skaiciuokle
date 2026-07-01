@@ -1,10 +1,10 @@
-import React from "react";
+import React, { useState } from "react";
 import { Button, Card, Col, Form, Row, Stack } from "react-bootstrap";
 
 const SkaiciuoklesParmetrai = ({
   formValues,
   setFormValues,
-  handleSubmit,
+  handleSubmit: parentHandleSubmit, // Rename to avoid conflict
   uniqueKategorijos,
   konteinerioTipas,
   setKonteinerioTipas,
@@ -13,6 +13,7 @@ const SkaiciuoklesParmetrai = ({
   containerSizes,
 }) => {
   const quantityOptions = Array.from(Array(11).keys()); // 0-10
+  const [validated, setValidated] = useState(false);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -35,8 +36,18 @@ const SkaiciuoklesParmetrai = ({
     0,
   );
 
+  const handleSubmit = (event) => {
+    const form = event.currentTarget;
+    if (form.checkValidity() === false || !formValues.plotas) {
+      event.preventDefault();
+      event.stopPropagation();
+    }
+    setValidated(true);
+    parentHandleSubmit(event); // Call the original handleSubmit passed from parent
+  };
+
   return (
-    <Form onSubmit={handleSubmit}>
+    <Form noValidate validated={validated} onSubmit={handleSubmit}>
       <Stack gap={3}>
         <Row className="g-2">
           <Col md>
@@ -54,6 +65,9 @@ const SkaiciuoklesParmetrai = ({
                   </option>
                 ))}
               </Form.Select>
+              <Form.Control.Feedback type="invalid">
+                Prašome pasirinkti paskirtį.
+              </Form.Control.Feedback>
             </Form.Group>
           </Col>
           <Col md>
@@ -67,7 +81,12 @@ const SkaiciuoklesParmetrai = ({
                 onChange={handleChange}
                 min="0"
                 step="0.01"
+                placeholder="Įveskite plotą"
+                isInvalid={validated && !formValues.plotas}
               />
+              <Form.Control.Feedback type="invalid">
+                Prašome įvesti plotą.
+              </Form.Control.Feedback>
             </Form.Group>
           </Col>
         </Row>
@@ -100,6 +119,9 @@ const SkaiciuoklesParmetrai = ({
                   <option value={26}>26</option>
                   <option value={52}>52</option>
                 </Form.Select>
+                <Form.Control.Feedback type="invalid">
+                  Prašome pasirinkti pakėlimų skaičių.
+                </Form.Control.Feedback>
               </Form.Group>
             </Col>
           )}
