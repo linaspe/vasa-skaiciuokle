@@ -30,21 +30,21 @@ const RinkliavosRezultatai = ({ pastoviojiDalis, kintamojiDalis }) => {
         <thead>
           <tr>
             <th className="fw-bold">Apskaičiuota  rinkliava už 2026 metus</th>
-            <th className="text-end fw-bold">Suma</th>
+            <th className="text-end fw-bold text-nowrap">Suma</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>Pastovioji dalis</td>
-            <td className="text-end">{formatCurrency(pastoviojiDalis)} €</td>
+            <td className="text-end text-nowrap">{formatCurrency(pastoviojiDalis)} €</td>
           </tr>
           <tr>
             <td>Kintamoji dalis</td>
-            <td className="text-end">{formatCurrency(kintamojiDalis)} €</td>
+            <td className="text-end text-nowrap">{formatCurrency(kintamojiDalis)} €</td>
           </tr>
           <tr className="fw-bold">
             <td>Bendra suma</td>
-            <td className="text-end">{formatCurrency(bendraSuma)} €</td>
+            <td className="text-end text-nowrap">{formatCurrency(bendraSuma)} €</td>
           </tr>
         </tbody>
       </Table>
